@@ -35,14 +35,9 @@ clearance.
 3. [Objectives](#objectives)
 4. [Methodology](#methodology)
 5. [Models](#models)
-6. [Repository Structure](#repository-structure)
-7. [Getting Started](#getting-started)
-8. [Reported Results](#reported-results)
-9. [Limitations and Future Work](#limitations-and-future-work)
-10. [Expected Outcomes](#expected-outcomes)
-11. [References](#references)
-12. [Citation, License and Contact](#citation-license-and-contact)
-
+6. [Reported Results](#reported-results)
+7. [Limitations and Future Work](#limitations-and-future-work)
+8. [Expected Outcomes](#expected-outcomes)
 ---
 
 ## Introduction
